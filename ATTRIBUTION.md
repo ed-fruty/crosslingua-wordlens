@@ -29,8 +29,13 @@ Each pack also carries its own attribution string (shown on the device):
 - `word-lens-en-es.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-fr.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-hu.lens`: Glosses: Wiktionary (CC-BY-SA-4.0) via kaikki.org. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-4.0.
+- `word-lens-en-it.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
+- `word-lens-en-ja.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
+- `word-lens-en-nl.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
+- `word-lens-en-pl.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-pt.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-ru.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
+- `word-lens-en-tr.lens`: Glosses: WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-uk.lens`: Glosses: machine-translated (Google Translate) from the Readest en-ru Word Lens pack, whose glosses come from WikDict (CC-BY-SA-3.0), derived from DBnary/Wiktionary. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-3.0.
 - `word-lens-en-vi.lens`: Glosses: Wiktionary (CC-BY-SA-4.0) via kaikki.org. Frequency: hermitdave/FrequencyWords from OpenSubtitles/OPUS (CC-BY-SA-4.0). License: CC-BY-SA-4.0.
 - `word-lens-en-zh.lens`: Word Lens data derived from Readest's Word Lens packs (https://github.com/readest/readest). See ATTRIBUTION.md for sources and licences.

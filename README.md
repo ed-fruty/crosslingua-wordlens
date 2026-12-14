@@ -27,29 +27,34 @@ https://github.com/ed-fruty/crosslingua-wordlens/releases/latest/download/word-l
 `derived` — выведен нами (en-uk, см. ниже), `ua-dict` — импортирован из ua-dict.
 
 <!-- packs-table:begin -->
-Пакетов: 19, всего 21.9 MB.
+Пакетов: 24, всего 26.7 MB.
 
 | Пара | Исходный | Перевод | Происхождение | Размер | Леммы | Записи (с формами) |
 |---|---|---|---|---:|---:|---:|
-| `de-en` | de | en | readest | 1.32 MB | 13806 | 63088 |
-| `en-ar` | en | ar | readest | 0.69 MB | 12870 | 26331 |
-| `en-de` | en | de | readest | 0.80 MB | 14926 | 31789 |
-| `en-en` | en | en | readest (определения на английском) | 1.41 MB | 24246 | 56686 |
-| `en-es` | en | es | readest | 0.79 MB | 14769 | 31798 |
-| `en-fr` | en | fr | readest | 0.77 MB | 15070 | 31688 |
-| `en-hu` | en | hu | readest | 0.74 MB | 13639 | 29391 |
-| `en-pt` | en | pt | readest | 0.77 MB | 14656 | 31715 |
-| `en-ru` | en | ru | readest | 0.99 MB | 14914 | 31691 |
-| `en-uk` | en | uk | derived из en-ru (машинный перевод) | 0.80 MB | 14914 | 31691 |
-| `en-vi` | en | vi | readest | 0.53 MB | 9759 | 20572 |
-| `en-zh` | en | zh | readest | 1.42 MB | 24446 | 56714 |
-| `es-en` | es | en | readest | 1.26 MB | 10949 | 68297 |
-| `fr-en` | fr | en | readest | 1.33 MB | 12361 | 68151 |
-| `it-en` | it | en | readest | 1.37 MB | 11657 | 72058 |
-| `pt-en` | pt | en | readest | 1.72 MB | 11808 | 95878 |
+| `de-en` | de | en | readest | 1.90 MB | 14639 | 94200 |
+| `en-ar` | en | ar | readest | 0.69 MB | 12956 | 25927 |
+| `en-de` | en | de | readest | 0.80 MB | 15087 | 31241 |
+| `en-en` | en | en | readest (определения на английском) | 1.44 MB | 25066 | 56590 |
+| `en-es` | en | es | readest | 0.79 MB | 14929 | 31256 |
+| `en-fr` | en | fr | readest | 0.77 MB | 15222 | 31140 |
+| `en-hu` | en | hu | readest | 0.74 MB | 13785 | 28905 |
+| `en-it` | en | it | readest | 0.77 MB | 14893 | 31259 |
+| `en-ja` | en | ja | readest | 0.78 MB | 14578 | 30759 |
+| `en-nl` | en | nl | readest | 0.77 MB | 14745 | 31254 |
+| `en-pl` | en | pl | readest | 0.78 MB | 14992 | 31220 |
+| `en-pt` | en | pt | readest | 0.76 MB | 14803 | 31186 |
+| `en-ru` | en | ru | readest | 1.01 MB | 15072 | 31169 |
+| `en-tr` | en | tr | readest | 0.73 MB | 14423 | 30860 |
+| `en-uk` | en | uk | derived из en-ru (машинный перевод) | 0.80 MB | 15072 | 31169 |
+| `en-vi` | en | vi | readest | 0.52 MB | 9679 | 20024 |
+| `en-zh` | en | zh | readest | 1.44 MB | 25255 | 56620 |
+| `es-en` | es | en | readest | 1.30 MB | 12629 | 68565 |
+| `fr-en` | fr | en | readest | 1.40 MB | 14051 | 69918 |
+| `it-en` | it | en | readest | 1.41 MB | 13654 | 72535 |
+| `pt-en` | pt | en | readest | 1.80 MB | 13324 | 98936 |
 | `ro-ru` | ro | ru | ua-dict (профиль personal) | 1.83 MB | 13450 | 89021 |
 | `ro-uk` | ro | uk | ua-dict (профиль personal) | 1.89 MB | 13540 | 89753 |
-| `ru-en` | ru | en | readest | 1.48 MB | 8780 | 56172 |
+| `ru-en` | ru | en | readest | 1.55 MB | 11063 | 56640 |
 <!-- packs-table:end -->
 
 Это все пакеты, которые есть у Readest (на CDN и в `apps/readest-app/data/wordlens` его
